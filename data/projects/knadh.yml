@@ -7,7 +7,7 @@
   dogfood: true
   language: CSS
   license: MIT
-  stars: 5620
+  stars: 5688
   topics:
     - component-library
     - css
@@ -20,7 +20,7 @@
     - web-ui
     - web-ui-framework
     - webcomponents
-  updated_at: "2026-11-01T11:40:16Z"
+  updated_at: "2026-11-28T17:46:41Z"
   github_uri: knadh/oat
   repo_url: https://github.com/knadh/oat
   homepage_url: https://oat.ink
@@ -34,7 +34,7 @@
   dogfood: true
   language: Go
   license: MIT
-  stars: 4243
+  stars: 4250
   topics:
     - config
     - config-loader
@@ -63,7 +63,7 @@
   dogfood: false
   language: Go
   license: MIT
-  stars: 2834
+  stars: 2833
   topics:
     - dns
     - dns-server
@@ -225,7 +225,7 @@
   dogfood: true
   language: Go
   license: MIT
-  stars: 187
+  stars: 188
   topics:
     - email-client
     - email-sender
@@ -285,7 +285,7 @@
   dogfood: false
   language: JavaScript
   license: MIT
-  stars: 143
+  stars: 144
   topics:
     - alpinejs
     - browser-navigation

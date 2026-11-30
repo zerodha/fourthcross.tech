@@ -7,7 +7,7 @@
   dogfood: false
   language: Go
   license: GPL-3.0
-  stars: 4560
+  stars: 4565
   topics:
     - dns
     - dns-client
@@ -34,7 +34,7 @@
     - google-chat
     - monitoring
     - prometheus
-  updated_at: "2026-07-29T07:57:23Z"
+  updated_at: "2026-11-24T17:40:36Z"
   github_uri: mr-karan/calert
   repo_url: https://github.com/mr-karan/calert
   homepage_url:
@@ -48,7 +48,7 @@
   dogfood: false
   language: Go
   license: MIT
-  stars: 159
+  stars: 160
   topics:
     - gitops
     - kubernetes

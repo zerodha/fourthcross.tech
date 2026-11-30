@@ -7,7 +7,7 @@
   dogfood: false
   language: Go
   license: MIT
-  stars: 41
+  stars: 42
   topics:
     - dotfile-manager
     - dotfiles
