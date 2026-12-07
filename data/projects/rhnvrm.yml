@@ -27,7 +27,7 @@
   dogfood: false
   language: Go
   license: BSD-2-Clause
-  stars: 142
+  stars: 143
   topics: []
   updated_at: "2026-08-10T14:26:06Z"
   github_uri: rhnvrm/linkpage
@@ -45,7 +45,7 @@
   license: MIT
   stars: 45
   topics: []
-  updated_at: "2026-11-16T08:28:45Z"
+  updated_at: "2026-12-01T11:40:18Z"
   github_uri: rhnvrm/listmonk-mcp
   repo_url: https://github.com/rhnvrm/listmonk-mcp
   homepage_url: https://rhnvrm.github.io/listmonk-mcp/
@@ -61,7 +61,7 @@
   license: MIT
   stars: 11
   topics: []
-  updated_at: "2026-11-30T02:32:50Z"
+  updated_at: "2026-12-07T01:37:10Z"
   github_uri: rhnvrm/exchange-circulars
   repo_url: https://github.com/rhnvrm/exchange-circulars
   homepage_url: https://exchangecirculars.com/

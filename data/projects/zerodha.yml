@@ -7,7 +7,7 @@
   dogfood: false
   language: Go
   license: MIT
-  stars: 338
+  stars: 340
   topics: []
   updated_at: "2026-11-23T09:52:12Z"
   github_uri: zerodha/kite-mcp-server
