@@ -7,7 +7,7 @@
   dogfood: false
   language: Go
   license: MIT
-  stars: 340
+  stars: 342
   topics: []
   updated_at: "2026-11-23T09:52:12Z"
   github_uri: zerodha/kite-mcp-server
@@ -57,7 +57,7 @@
     - session-manager
     - session-store
     - sessions
-  updated_at: "2026-10-20T16:39:46Z"
+  updated_at: "2026-12-12T19:14:29Z"
   github_uri: zerodha/simplesessions
   repo_url: https://github.com/zerodha/simplesessions
   homepage_url: https://pkg.go.dev/github.com/zerodha/simplesessions

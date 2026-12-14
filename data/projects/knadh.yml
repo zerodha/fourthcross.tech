@@ -7,7 +7,7 @@
   dogfood: true
   language: CSS
   license: MIT
-  stars: 5710
+  stars: 5733
   topics:
     - component-library
     - css
@@ -34,7 +34,7 @@
   dogfood: true
   language: Go
   license: MIT
-  stars: 4256
+  stars: 4258
   topics:
     - config
     - config-loader
@@ -49,7 +49,7 @@
     - toml
     - viper
     - yaml
-  updated_at: "2026-11-19T16:02:38Z"
+  updated_at: "2026-12-12T23:03:06Z"
   github_uri: knadh/koanf
   repo_url: https://github.com/knadh/koanf
   homepage_url:
@@ -63,7 +63,7 @@
   dogfood: false
   language: Go
   license: MIT
-  stars: 2835
+  stars: 2836
   topics:
     - dns
     - dns-server
@@ -84,7 +84,7 @@
   dogfood: false
   language: Python
   license: MIT
-  stars: 1177
+  stars: 1178
   topics:
     - exporter
     - static-site
@@ -285,7 +285,7 @@
   dogfood: false
   language: JavaScript
   license: MIT
-  stars: 145
+  stars: 144
   topics:
     - alpinejs
     - browser-navigation
@@ -524,7 +524,7 @@
   dogfood: true
   language: Go
   license: MIT
-  stars: 41
+  stars: 42
   topics:
     - pprof
     - profiler

@@ -7,12 +7,12 @@
   dogfood: false
   language: Go
   license: GPL-3.0
-  stars: 4576
+  stars: 4584
   topics:
     - dns
     - dns-client
     - doh
-  updated_at: "2026-12-03T17:19:37Z"
+  updated_at: "2026-12-07T13:06:40Z"
   github_uri: mr-karan/doggo
   repo_url: https://github.com/mr-karan/doggo
   homepage_url: https://doggo.mrkaran.dev/
@@ -26,7 +26,7 @@
   dogfood: true
   language: Go
   license: MIT
-  stars: 213
+  stars: 214
   topics:
     - alerting
     - alertmanager

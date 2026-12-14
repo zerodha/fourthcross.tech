@@ -35,7 +35,7 @@
   dogfood: false
   language: Rust
   license:
-  stars: 1
+  stars: 2
   topics: []
   updated_at: "2026-09-16T10:20:07Z"
   github_uri: satya10x/pg-relay

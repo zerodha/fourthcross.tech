@@ -2,18 +2,24 @@
 # see the field documentation there. Aggregated via config.extra.project_files.
 
 - name: tagflow
-  description: Native rich content runtime for flutter apps, with html rendering, trusted json documents, and live content patches
+  description: Native rich content runtime for Flutter apps with an HTML renderer, Markdown and live updates.
   category: libs
   dogfood: true
   language: Dart
   license: MIT
   stars: 21
   topics:
+    - dart
     - flutter
+    - flutter-widgets
     - html
+    - html-renderer
     - html-to-flutter
+    - markdown
+    - rich-text
+    - server-driven-ui
     - tagflow
-  updated_at: "2026-11-12T09:01:15Z"
+  updated_at: "2026-12-13T23:40:34Z"
   github_uri: devaryakjha/tagflow
   repo_url: https://github.com/devaryakjha/tagflow
   homepage_url: https://pub.dev/packages/tagflow
@@ -22,14 +28,19 @@
   author_github: devaryakjha
 
 - name: kapi.run
-  description: Collaborative group food ordering on Swiggy. Participants submit items to a shared session and the organiser syncs the combined cart.
+  description: Create a Swiggy group order with friends or teammates. Build one cart together and let the organizer check out in Swiggy.
   category: services
   dogfood: false
   language: TypeScript
   license:
   stars: 6
-  topics: []
-  updated_at: "2026-08-13T09:26:33Z"
+  topics:
+    - collaboration
+    - food-delivery
+    - group-ordering
+    - swiggy
+    - typescript
+  updated_at: "2026-12-13T21:56:36Z"
   github_uri: devaryakjha/kapi.run
   repo_url: https://github.com/devaryakjha/kapi.run
   homepage_url: https://kapi.run/

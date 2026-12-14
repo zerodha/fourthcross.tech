@@ -7,7 +7,7 @@
   dogfood: false
   language: Python
   license: MIT
-  stars: 163
+  stars: 164
   topics:
     - implied-volatility
     - option-chain-stream

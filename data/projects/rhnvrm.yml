@@ -7,7 +7,7 @@
   dogfood: true
   language: Go
   license:
-  stars: 216
+  stars: 217
   topics:
     - aws
     - aws-s3
@@ -61,7 +61,7 @@
   license: MIT
   stars: 11
   topics: []
-  updated_at: "2026-12-07T01:37:10Z"
+  updated_at: "2026-12-14T02:34:45Z"
   github_uri: rhnvrm/exchange-circulars
   repo_url: https://github.com/rhnvrm/exchange-circulars
   homepage_url: https://exchangecirculars.com/
@@ -107,7 +107,7 @@
   dogfood: false
   language: Go
   license:
-  stars: 8
+  stars: 9
   topics: []
   updated_at: "2026-11-05T10:46:45Z"
   github_uri: rhnvrm/s3site

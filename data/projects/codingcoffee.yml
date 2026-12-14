@@ -68,7 +68,7 @@
   dogfood: true
   language: Go
   license: MIT
-  stars: 2
+  stars: 3
   topics: []
   updated_at: "2026-08-25T07:07:18Z"
   github_uri: codingcoffee/openmetadata-ingestion-go

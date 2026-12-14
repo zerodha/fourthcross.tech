@@ -27,7 +27,7 @@
   dogfood: true
   language: Go
   license: AGPL-3.0
-  stars: 24598
+  stars: 24691
   topics:
     - campaign
     - campaign-management
@@ -56,7 +56,7 @@
   dogfood: true
   language: Go
   license: AGPL-3.0
-  stars: 3265
+  stars: 4285
   topics:
     - ai-agent
     - chat-widget
@@ -76,7 +76,7 @@
     - ticketing-system
     - vue
     - zendesk
-  updated_at: "2026-12-03T12:35:12Z"
+  updated_at: "2026-12-13T20:08:57Z"
   github_uri: abhinavxd/libredesk
   repo_url: https://github.com/abhinavxd/libredesk
   homepage_url: https://libredesk.io
@@ -101,7 +101,7 @@
     - opentelemetry
     - self-hosted
     - victorialogs
-  updated_at: "2026-12-05T10:29:10Z"
+  updated_at: "2026-12-11T12:16:34Z"
   github_uri: mr-karan/logchef
   repo_url: https://github.com/mr-karan/logchef
   homepage_url: https://logchef.app/
@@ -115,7 +115,7 @@
   dogfood: true
   language: Go
   license: MIT
-  stars: 1294
+  stars: 1295
   topics:
     - broker-backend
     - database
@@ -142,7 +142,7 @@
   dogfood: true
   language: Go
   license: Apache-2.0
-  stars: 21
+  stars: 23
   topics:
     - browser-calling
     - cpaas
@@ -156,7 +156,7 @@
     - voice
     - voip
     - webrtc
-  updated_at: "2026-12-06T14:41:09Z"
+  updated_at: "2026-12-10T06:39:14Z"
   github_uri: shridarpatil/tring
   repo_url: https://github.com/shridarpatil/tring
   homepage_url: https://tring.tel/
@@ -170,7 +170,7 @@
   dogfood: true
   language: Go
   license: AGPL-3.0
-  stars: 1797
+  stars: 1805
   topics:
     - whatsapp
     - whatsapp-api
@@ -180,7 +180,7 @@
     - whatsapp-chat
     - whatsapp-voice-call
     - whatsapp-voip
-  updated_at: "2026-12-06T11:32:15Z"
+  updated_at: "2026-12-11T10:55:16Z"
   github_uri: shridarpatil/whatomate
   repo_url: https://github.com/shridarpatil/whatomate
   homepage_url: https://whatomate.io/
@@ -194,7 +194,7 @@
   dogfood: true
   language: Go
   license: MIT
-  stars: 559
+  stars: 560
   topics:
     - email-verification
     - mobile-number-verification
@@ -217,7 +217,7 @@
   dogfood: true
   language: Go
   license: Apache-2.0
-  stars: 354
+  stars: 356
   topics:
     - automation
     - devops
@@ -228,7 +228,7 @@
     - self-service
     - workflow
     - workflow-automation
-  updated_at: "2026-11-14T03:10:05Z"
+  updated_at: "2026-12-11T05:50:47Z"
   github_uri: cvhariharan/flowctl
   repo_url: https://github.com/cvhariharan/flowctl
   homepage_url: https://flowctl.net
@@ -242,9 +242,9 @@
   dogfood: true
   language: Rust
   license: AGPL-3.0
-  stars: 518
+  stars: 527
   topics: []
-  updated_at: "2026-12-02T17:15:39Z"
+  updated_at: "2026-12-12T12:11:37Z"
   github_uri: iamd3vil/blobasaur
   repo_url: https://github.com/iamd3vil/blobasaur
   homepage_url:
@@ -258,7 +258,7 @@
   dogfood: true
   language: Rust
   license: AGPL-3.0
-  stars: 78
+  stars: 79
   topics:
     - mail-server
     - rust
@@ -303,7 +303,7 @@
   license: MIT
   stars: 72
   topics: []
-  updated_at: "2026-08-19T07:14:18Z"
+  updated_at: "2026-12-10T11:18:46Z"
   github_uri: lebmatter/exampro
   repo_url: https://github.com/lebmatter/exampro
   homepage_url: https://lebmatter.github.io/exampro/
@@ -317,7 +317,7 @@
   dogfood: true
   language: Go
   license: AGPL-3.0
-  stars: 102
+  stars: 108
   topics:
     - approval-workflow
     - boards
@@ -335,7 +335,7 @@
     - task-manager
     - task-manager-app
     - todo
-  updated_at: "2026-12-06T17:44:13Z"
+  updated_at: "2026-12-11T07:43:38Z"
   github_uri: bureaucatorg/bureaucat
   repo_url: https://github.com/bureaucatorg/bureaucat
   homepage_url: https://www.bureaucat.org
@@ -343,7 +343,7 @@
   logo: logos/bureaucat.svg
   author_github: codingcoffee
 
-- name: oore.build
+- name: oore
   description: Self-hosted, Flutter-first mobile CI and internal app distribution platform.
   category: services
   dogfood: true
@@ -351,15 +351,22 @@
   license: MIT
   stars: 31
   topics:
+    - android
+    - app-distribution
+    - build-automation
     - ci
     - ci-cd
     - cicd
     - dart
     - flutter
+    - ios
+    - macos
+    - mobile-ci
     - rust
-  updated_at: "2026-12-04T19:22:10Z"
-  github_uri: oore-ci/oore.build
-  repo_url: https://github.com/oore-ci/oore.build
+    - self-hosted
+  updated_at: "2026-12-13T23:38:28Z"
+  github_uri: oore-ci/oore
+  repo_url: https://github.com/oore-ci/oore
   homepage_url: https://oore.build
   image: oore-build.png
   logo: logos/oore.svg
@@ -408,7 +415,7 @@
   dogfood: true
   language: Go
   license: AGPL-3.0
-  stars: 11
+  stars: 12
   topics: []
   updated_at: "2026-09-22T07:35:33Z"
   github_uri: toriigateorg/torii
@@ -449,7 +456,7 @@
   dogfood: true
   language: Go
   license: AGPL-3.0
-  stars: 55
+  stars: 58
   topics:
     - dms
     - document-management
@@ -459,7 +466,7 @@
     - paperless-ngx
     - self-hosted
     - sqlite
-  updated_at: "2026-11-27T07:44:43Z"
+  updated_at: "2026-12-13T14:15:04Z"
   github_uri: johnnybravo-xyz/suchi
   repo_url: https://github.com/johnnybravo-xyz/suchi
   homepage_url: https://suchi.page
@@ -496,14 +503,14 @@
   dogfood: false
   language: Go
   license: AGPL-3.0
-  stars: 9
+  stars: 11
   topics:
     - ai
     - code-execution
     - sandbox
     - vm
     - web-development
-  updated_at: "2026-12-06T20:15:14Z"
+  updated_at: "2026-12-13T09:43:22Z"
   github_uri: getdummie/dummie
   repo_url: https://github.com/getdummie/dummie
   homepage_url: https://dummie.dev
@@ -512,14 +519,23 @@
   author_github: codingcoffee
 
 - name: matty
-  description: A native Mattermost client
+  description: A native Mattermost desktop client for macOS, Linux and Windows, built with Rust and GPUI. Works offline and on the web.
   category: apps
   dogfood: false
   language: Rust
   license: MIT
-  stars: 14
-  topics: []
-  updated_at: "2026-12-07T02:37:05Z"
+  stars: 26
+  topics:
+    - chat-client
+    - cross-platform
+    - desktop-app
+    - gpui
+    - mattermost
+    - mattermost-client
+    - offline-first
+    - rust
+    - webassembly
+  updated_at: "2026-12-14T00:08:15Z"
   github_uri: karyalabs/matty
   repo_url: https://github.com/karyalabs/matty
   homepage_url: https://karyalabs.dev/matty/
@@ -528,14 +544,22 @@
   author_github: devaryakjha
 
 - name: chek
-  description: Cross-platform reader for manga, manhwa, comics, and books, with self-hosted server support.
+  description: Manga, manhwa, ebook and comic reader for iOS and the web, with an optional self-hosted Rust server.
   category: apps
   dogfood: false
   language: Rust
   license: AGPL-3.0
   stars: 3
-  topics: []
-  updated_at: "2026-12-03T03:17:19Z"
+  topics:
+    - comic-reader
+    - comics
+    - ebook-reader
+    - epub
+    - manga
+    - manga-reader
+    - rust
+    - self-hosted
+  updated_at: "2026-12-09T21:05:38Z"
   github_uri: readchek/chek
   repo_url: https://github.com/readchek/chek
   homepage_url: https://chek.page
