@@ -204,3 +204,51 @@
   image:
   logo:
   author_github: mr-karan
+
+- name: writ
+  description: Plan, approve, and apply OpenTofu on your own server. A self-hosted control plane with policy checks, approvals, a sealed apply with roles no CI job holds, drift checks, and an audit log. One binary.
+  category: apps
+  dogfood: true
+  language: Go
+  license: Apache-2.0
+  stars: 2
+  topics:
+    - approvals
+    - control-plane
+    - devops
+    - gitops
+    - iac
+    - infrastructure-as-code
+    - opentofu
+    - platform-engineering
+    - self-hosted
+    - terraform
+  updated_at: "2026-12-01T08:34:15Z"
+  github_uri: mr-karan/writ
+  repo_url: https://github.com/mr-karan/writ
+  homepage_url: https://writ.mrkaran.dev
+  image:
+  logo:
+  author_github: mr-karan
+
+- name: hodor
+  description: Agentic code reviewer for GitHub PRs and GitLab MRs. It reasons over several steps and calls tools on its own, so it catches bugs that span files.
+  category: utils
+  dogfood: true
+  language: TypeScript
+  license: MIT
+  stars: 118
+  topics:
+    - agent
+    - ai
+    - ci-cd
+    - code-quality
+    - code-review
+    - developer-tools
+  updated_at: "2026-11-09T04:54:54Z"
+  github_uri: mr-karan/hodor
+  repo_url: https://github.com/mr-karan/hodor
+  homepage_url:
+  image:
+  logo:
+  author_github: mr-karan
