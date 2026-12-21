@@ -19,9 +19,9 @@
     - rich-text
     - server-driven-ui
     - tagflow
-  updated_at: "2026-12-13T23:40:34Z"
-  github_uri: devaryakjha/tagflow
-  repo_url: https://github.com/devaryakjha/tagflow
+  updated_at: "2026-12-17T21:20:55Z"
+  github_uri: karyalabs/tagflow
+  repo_url: https://github.com/karyalabs/tagflow
   homepage_url: https://pub.dev/packages/tagflow
   image:
   logo: logos/tagflow.svg

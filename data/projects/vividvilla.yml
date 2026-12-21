@@ -7,7 +7,7 @@
   dogfood: false
   language: Go
   license: MIT
-  stars: 1192
+  stars: 1194
   topics:
     - cli
     - data-visualization

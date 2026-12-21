@@ -5,17 +5,17 @@
 # data/featured.yml instead. Add non-featured ones to the list below.
 
 - name: mvm
-  description: "A quick CLI to create development sandbox microVMs from container images"
+  description: A quick CLI to create development sandbox microVMs from container images
   category: utils
   dogfood: false
   language: Go
   license: MIT
-  stars: 23
+  stars: 24
   topics:
+    - docker
     - microvm
     - sandbox
-    - docker
-  updated_at: "2026-06-28T12:01:00Z"
+  updated_at: "2026-10-25T06:19:22Z"
   github_uri: cvhariharan/mvm
   repo_url: https://github.com/cvhariharan/mvm
   homepage_url:
@@ -24,15 +24,14 @@
   author_github: cvhariharan
 
 - name: qssh
-  description: "SSH over QUIC"
+  description: SSH over QUIC
   category: utils
   dogfood: false
   language: Go
   license: MIT
   stars: 2
-  topics:
-    - SSH
-  updated_at: "2025-11-02T05:59:00Z"
+  topics: []
+  updated_at: "2026-12-12T22:14:23Z"
   github_uri: cvhariharan/qssh
   repo_url: https://github.com/cvhariharan/qssh
   homepage_url:

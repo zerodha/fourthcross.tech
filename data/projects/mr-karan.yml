@@ -7,12 +7,12 @@
   dogfood: false
   language: Go
   license: GPL-3.0
-  stars: 4584
+  stars: 4588
   topics:
     - dns
     - dns-client
     - doh
-  updated_at: "2026-12-07T13:06:40Z"
+  updated_at: "2026-12-17T07:08:49Z"
   github_uri: mr-karan/doggo
   repo_url: https://github.com/mr-karan/doggo
   homepage_url: https://doggo.mrkaran.dev/
@@ -26,7 +26,7 @@
   dogfood: true
   language: Go
   license: MIT
-  stars: 214
+  stars: 215
   topics:
     - alerting
     - alertmanager
@@ -70,7 +70,7 @@
   stars: 59
   topics:
     - nomad
-  updated_at: "2026-08-17T11:51:33Z"
+  updated_at: "2026-12-14T11:45:48Z"
   github_uri: mr-karan/nomctx
   repo_url: https://github.com/mr-karan/nomctx
   homepage_url:
@@ -206,24 +206,33 @@
   author_github: mr-karan
 
 - name: writ
-  description: Plan, approve, and apply OpenTofu on your own server. A self-hosted control plane with policy checks, approvals, a sealed apply with roles no CI job holds, drift checks, and an audit log. One binary.
+  description: Self-hosted control plane for OpenTofu. CI asks for plans, cloud credentials stay on your server, and a person applies the exact saved plan. One Go binary, Apache-2.0.
   category: apps
   dogfood: true
   language: Go
   license: Apache-2.0
-  stars: 2
+  stars: 19
   topics:
-    - approvals
+    - aws
     - control-plane
     - devops
+    - drift-detection
+    - github-actions
+    - gitlab-ci
     - gitops
+    - golang
     - iac
     - infrastructure-as-code
+    - oidc
+    - open-policy-agent
     - opentofu
     - platform-engineering
+    - policy-as-code
+    - rego
     - self-hosted
     - terraform
-  updated_at: "2026-12-01T08:34:15Z"
+    - terraform-state
+  updated_at: "2026-12-18T11:18:32Z"
   github_uri: mr-karan/writ
   repo_url: https://github.com/mr-karan/writ
   homepage_url: https://writ.mrkaran.dev
@@ -232,12 +241,12 @@
   author_github: mr-karan
 
 - name: hodor
-  description: Agentic code reviewer for GitHub PRs and GitLab MRs. It reasons over several steps and calls tools on its own, so it catches bugs that span files.
+  description: Agentic code reviewer for GitHub PRs and GitLab MRs. Multi-step reasoning with autonomous tool orchestration — catches bugs requiring analysis across files.
   category: utils
   dogfood: true
   language: TypeScript
   license: MIT
-  stars: 118
+  stars: 121
   topics:
     - agent
     - ai
@@ -245,7 +254,9 @@
     - code-quality
     - code-review
     - developer-tools
-  updated_at: "2026-11-09T04:54:54Z"
+    - litellm
+    - openhands
+  updated_at: "2026-12-18T14:06:05Z"
   github_uri: mr-karan/hodor
   repo_url: https://github.com/mr-karan/hodor
   homepage_url:

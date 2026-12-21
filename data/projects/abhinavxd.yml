@@ -7,7 +7,7 @@
   dogfood: false
   language: JavaScript
   license: MIT
-  stars: 12
+  stars: 13
   topics:
     - currency
     - currency-formatter
