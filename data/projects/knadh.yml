@@ -7,7 +7,7 @@
   dogfood: true
   language: CSS
   license: MIT
-  stars: 5747
+  stars: 5775
   topics:
     - component-library
     - css
@@ -20,7 +20,7 @@
     - web-ui
     - web-ui-framework
     - webcomponents
-  updated_at: "2026-11-28T17:46:41Z"
+  updated_at: "2026-12-21T07:29:33Z"
   github_uri: knadh/oat
   repo_url: https://github.com/knadh/oat
   homepage_url: https://oat.ink
@@ -34,7 +34,7 @@
   dogfood: true
   language: Go
   license: MIT
-  stars: 4259
+  stars: 4262
   topics:
     - config
     - config-loader
@@ -49,7 +49,7 @@
     - toml
     - viper
     - yaml
-  updated_at: "2026-12-12T23:03:06Z"
+  updated_at: "2026-12-26T09:44:58Z"
   github_uri: knadh/koanf
   repo_url: https://github.com/knadh/koanf
   homepage_url:
@@ -63,7 +63,7 @@
   dogfood: false
   language: Go
   license: MIT
-  stars: 2837
+  stars: 2838
   topics:
     - dns
     - dns-server
@@ -84,7 +84,7 @@
   dogfood: false
   language: Python
   license: MIT
-  stars: 1180
+  stars: 1183
   topics:
     - exporter
     - static-site
@@ -115,7 +115,7 @@
     - disposable
     - private-chat
     - private-messaging
-  updated_at: "2025-11-20T02:48:33Z"
+  updated_at: "2026-12-22T05:24:05Z"
   github_uri: knadh/niltalk
   repo_url: https://github.com/knadh/niltalk
   homepage_url:
@@ -209,7 +209,7 @@
   dogfood: true
   language: Go
   license:
-  stars: 206
+  stars: 207
   topics: []
   updated_at: "2026-11-09T06:42:40Z"
   github_uri: knadh/stuffbin

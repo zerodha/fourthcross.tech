@@ -27,7 +27,7 @@
   dogfood: true
   language: Go
   license: AGPL-3.0
-  stars: 24781
+  stars: 24884
   topics:
     - campaign
     - campaign-management
@@ -42,7 +42,7 @@
     - sms-gateway
     - smtp
     - transactional-emails
-  updated_at: "2026-12-19T02:14:51Z"
+  updated_at: "2026-12-28T02:10:42Z"
   github_uri: knadh/listmonk
   repo_url: https://github.com/knadh/listmonk
   homepage_url: https://listmonk.app
@@ -56,7 +56,7 @@
   dogfood: true
   language: Go
   license: AGPL-3.0
-  stars: 5619
+  stars: 5802
   topics:
     - ai-agent
     - chat-widget
@@ -76,7 +76,7 @@
     - ticketing-system
     - vue
     - zendesk
-  updated_at: "2026-12-20T10:04:24Z"
+  updated_at: "2026-12-27T21:19:51Z"
   github_uri: abhinavxd/libredesk
   repo_url: https://github.com/abhinavxd/libredesk
   homepage_url: https://libredesk.io
@@ -90,7 +90,7 @@
   dogfood: true
   language: Go
   license: AGPL-3.0
-  stars: 960
+  stars: 970
   topics:
     - alerting
     - clickhouse
@@ -110,7 +110,7 @@
     - opentelemetry
     - self-hosted
     - victorialogs
-  updated_at: "2026-12-20T07:33:31Z"
+  updated_at: "2026-12-27T08:47:55Z"
   github_uri: mr-karan/logchef
   repo_url: https://github.com/mr-karan/logchef
   homepage_url: https://logchef.app/
@@ -124,7 +124,7 @@
   dogfood: true
   language: Go
   license: MIT
-  stars: 1296
+  stars: 1303
   topics:
     - broker-backend
     - database
@@ -151,7 +151,7 @@
   dogfood: true
   language: Go
   license: Apache-2.0
-  stars: 24
+  stars: 26
   topics:
     - browser-calling
     - cpaas
@@ -165,7 +165,7 @@
     - voice
     - voip
     - webrtc
-  updated_at: "2026-12-20T14:51:30Z"
+  updated_at: "2026-12-25T16:30:39Z"
   github_uri: shridarpatil/tring
   repo_url: https://github.com/shridarpatil/tring
   homepage_url: https://tring.tel/
@@ -179,7 +179,7 @@
   dogfood: true
   language: Go
   license: AGPL-3.0
-  stars: 1817
+  stars: 1821
   topics:
     - whatsapp
     - whatsapp-api
@@ -189,7 +189,7 @@
     - whatsapp-chat
     - whatsapp-voice-call
     - whatsapp-voip
-  updated_at: "2026-12-20T05:21:57Z"
+  updated_at: "2026-12-21T09:55:08Z"
   github_uri: shridarpatil/whatomate
   repo_url: https://github.com/shridarpatil/whatomate
   homepage_url: https://whatomate.io/
@@ -251,9 +251,9 @@
   dogfood: true
   language: Rust
   license: AGPL-3.0
-  stars: 543
+  stars: 544
   topics: []
-  updated_at: "2026-12-12T12:11:37Z"
+  updated_at: "2026-12-26T08:44:37Z"
   github_uri: iamd3vil/blobasaur
   repo_url: https://github.com/iamd3vil/blobasaur
   homepage_url:
@@ -288,7 +288,7 @@
   dogfood: true
   language: Go
   license: MIT
-  stars: 108
+  stars: 109
   topics:
     - franz-go
     - high-availability
@@ -326,7 +326,7 @@
   dogfood: true
   language: Go
   license: AGPL-3.0
-  stars: 112
+  stars: 117
   topics:
     - approval-workflow
     - boards
@@ -344,7 +344,7 @@
     - task-manager
     - task-manager-app
     - todo
-  updated_at: "2026-12-17T09:39:19Z"
+  updated_at: "2026-12-26T08:01:03Z"
   github_uri: bureaucatorg/bureaucat
   repo_url: https://github.com/bureaucatorg/bureaucat
   homepage_url: https://www.bureaucat.org
@@ -373,7 +373,7 @@
     - mobile-ci
     - rust
     - self-hosted
-  updated_at: "2026-12-16T03:54:20Z"
+  updated_at: "2026-12-26T01:30:02Z"
   github_uri: oore-ci/oore
   repo_url: https://github.com/oore-ci/oore
   homepage_url: https://oore.build
@@ -440,7 +440,7 @@
   dogfood: false
   language: Rust
   license: AGPL-3.0
-  stars: 475
+  stars: 476
   topics:
     - academic
     - academic-website
@@ -465,7 +465,7 @@
   dogfood: true
   language: Go
   license: AGPL-3.0
-  stars: 61
+  stars: 64
   topics:
     - dms
     - document-management
@@ -475,7 +475,7 @@
     - paperless-ngx
     - self-hosted
     - sqlite
-  updated_at: "2026-12-14T04:25:14Z"
+  updated_at: "2026-12-27T13:25:39Z"
   github_uri: johnnybravo-xyz/suchi
   repo_url: https://github.com/johnnybravo-xyz/suchi
   homepage_url: https://suchi.page
@@ -519,7 +519,7 @@
     - sandbox
     - vm
     - web-development
-  updated_at: "2026-12-20T17:02:58Z"
+  updated_at: "2026-12-23T18:11:59Z"
   github_uri: getdummie/dummie
   repo_url: https://github.com/getdummie/dummie
   homepage_url: https://dummie.dev
@@ -533,7 +533,7 @@
   dogfood: false
   language: Rust
   license: MIT
-  stars: 36
+  stars: 50
   topics:
     - chat-client
     - cross-platform
@@ -544,7 +544,7 @@
     - offline-first
     - rust
     - webassembly
-  updated_at: "2026-12-21T02:53:46Z"
+  updated_at: "2026-12-28T00:04:02Z"
   github_uri: karyalabs/matty
   repo_url: https://github.com/karyalabs/matty
   homepage_url: https://karyalabs.dev/matty/
@@ -568,7 +568,7 @@
     - manga-reader
     - rust
     - self-hosted
-  updated_at: "2026-12-21T03:03:01Z"
+  updated_at: "2026-12-25T07:37:42Z"
   github_uri: readchek/chek
   repo_url: https://github.com/readchek/chek
   homepage_url: https://chek.page
