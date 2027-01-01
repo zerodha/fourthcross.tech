@@ -434,6 +434,87 @@
   logo: logos/torii.svg
   author_github: codingcoffee
 
+- name: writ
+  description: Self-hosted control plane for OpenTofu. CI asks for plans, cloud credentials stay on your server, and a person applies the exact saved plan. One Go binary, Apache-2.0.
+  category: apps
+  dogfood: true
+  language: Go
+  license: Apache-2.0
+  stars: 21
+  topics:
+    - aws
+    - control-plane
+    - devops
+    - drift-detection
+    - github-actions
+    - gitlab-ci
+    - gitops
+    - golang
+    - iac
+    - infrastructure-as-code
+    - oidc
+    - open-policy-agent
+    - opentofu
+    - platform-engineering
+    - policy-as-code
+    - rego
+    - self-hosted
+    - terraform
+    - terraform-state
+  updated_at: "2026-12-26T04:45:01Z"
+  github_uri: mr-karan/writ
+  repo_url: https://github.com/mr-karan/writ
+  homepage_url: https://writ.mrkaran.dev
+  image: writ.webp
+  logo: logos/writ.svg
+  author_github: mr-karan
+
+- name: filemonk
+  description: Self-hosted file sharing for teams. One Go binary, PostgreSQL, and S3 or local storage.
+  category: apps
+  dogfood: true
+  language: Go
+  license: AGPL-3.0
+  stars: 9
+  topics:
+    - docker
+    - file-server
+    - file-sharing
+    - file-upload
+    - golang
+    - oidc
+    - postgresql
+    - s3
+    - self-hosted
+    - tus
+    - webdav
+  updated_at: "2026-12-30T09:57:38Z"
+  github_uri: mr-karan/filemonk
+  repo_url: https://github.com/mr-karan/filemonk
+  homepage_url: https://filemonk.mrkaran.dev
+  image: filemonk.webp
+  logo: logos/filemonk.svg
+  author_github: mr-karan
+
+- name: doggo
+  description: 🐶 Command-line DNS Client for Humans. Written in Golang
+  category: utils
+  dogfood: false
+  language: Go
+  license: GPL-3.0
+  stars: 4602
+  topics:
+    - dns
+    - dns-client
+    - doh
+  updated_at: "2026-12-30T05:54:09Z"
+  github_uri: mr-karan/doggo
+  repo_url: https://github.com/mr-karan/doggo
+  homepage_url: https://doggo.mrkaran.dev/
+  image: doggo.webp
+  logo: logos/doggo.svg
+  author_github: mr-karan
+
 - name: dictpress
   description: A stand-alone web server application for building and publishing full fledged dictionary websites and APIs for any language.
   category: services
