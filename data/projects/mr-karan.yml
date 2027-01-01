@@ -1,25 +1,6 @@
 # Projects owned by github.com/mr-karan. Same schema as data/featured.yml —
 # see the field documentation there. Aggregated via config.extra.project_files.
 
-- name: doggo
-  description: ":dog: Command-line DNS Client for Humans. Written in Golang"
-  category: utils
-  dogfood: false
-  language: Go
-  license: GPL-3.0
-  stars: 4596
-  topics:
-    - dns
-    - dns-client
-    - doh
-  updated_at: "2026-12-17T07:08:49Z"
-  github_uri: mr-karan/doggo
-  repo_url: https://github.com/mr-karan/doggo
-  homepage_url: https://doggo.mrkaran.dev/
-  image:
-  logo:
-  author_github: mr-karan
-
 - name: calert
   description: 🔔 Send alert notifications to Google Chat via Prometheus Alertmanager
   category: services
@@ -201,41 +182,6 @@
   github_uri: mr-karan/eks-gitops
   repo_url: https://github.com/mr-karan/eks-gitops
   homepage_url:
-  image:
-  logo:
-  author_github: mr-karan
-
-- name: writ
-  description: Self-hosted control plane for OpenTofu. CI asks for plans, cloud credentials stay on your server, and a person applies the exact saved plan. One Go binary, Apache-2.0.
-  category: apps
-  dogfood: true
-  language: Go
-  license: Apache-2.0
-  stars: 21
-  topics:
-    - aws
-    - control-plane
-    - devops
-    - drift-detection
-    - github-actions
-    - gitlab-ci
-    - gitops
-    - golang
-    - iac
-    - infrastructure-as-code
-    - oidc
-    - open-policy-agent
-    - opentofu
-    - platform-engineering
-    - policy-as-code
-    - rego
-    - self-hosted
-    - terraform
-    - terraform-state
-  updated_at: "2026-12-26T04:45:01Z"
-  github_uri: mr-karan/writ
-  repo_url: https://github.com/mr-karan/writ
-  homepage_url: https://writ.mrkaran.dev
   image:
   logo:
   author_github: mr-karan
